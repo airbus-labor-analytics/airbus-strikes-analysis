@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_sync": "2026-12-14T23:57:44.678907+00:00",
-  "last_successful_sync": "2026-12-14T23:57:44.678907+00:00",
+  "last_sync": "2026-12-15T17:25:45.063024+00:00",
+  "last_successful_sync": "2026-12-15T17:25:45.063024+00:00",
   "status": "OK",
   "system_status": "healthy",
   "news_count": 0,
@@ -9,24 +9,24 @@
   "notebooklm_sync": {
     "status": "SUCCESS",
     "uploaded_count": 5,
-    "last_attempt": "2026-12-14T23:57:44.678907+00:00"
+    "last_attempt": "2026-12-15T17:25:45.063024+00:00"
   },
   "polling_interval_seconds": 30,
   "sources": {
     "telegram_archive": {
       "status": "active",
       "total_docs": 275,
-      "last_message_ts": "2026-12-14T23:57:44.788056+00:00"
+      "last_message_ts": "2026-12-15T17:25:45.209337+00:00"
     },
     "sima_news_feed": {
       "status": "idle",
       "total_articles": 0,
-      "last_article_ts": "2026-12-14T23:57:45.422893+00:00"
+      "last_article_ts": "2026-12-15T17:25:45.880995+00:00"
     },
     "airbus_press_releases": {
       "status": "idle",
       "total_articles": 0,
-      "last_article_ts": "2026-12-14T23:57:45.891996+00:00"
+      "last_article_ts": "2026-12-15T17:25:46.217176+00:00"
     },
     "beluga_transport_status": {
       "status": "active",
@@ -39,8 +39,8 @@
     }
   },
   "latest_event": {
-    "event_id": "evt_20261214_235744",
-    "duration_ms": 1397,
+    "event_id": "evt_20261215_172545",
+    "duration_ms": 1289,
     "status": "healthy",
     "error_message": null
   }
